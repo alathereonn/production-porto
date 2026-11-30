@@ -38,7 +38,7 @@
         {
       "title": "Checkpoint",
       "description": "Keep track of your games, one session at a time.\nCheckpoint is an Android game backlog tracker that lets you discover games, organize your library, create daily quests, and track play sessions with a notification timer.",
-      "image": "src/images/Pasted image.png",
+      "image": "src/images/checkpoint.webp",
       "tags": ["Flutter", "Dart", "SQLite", "RAWG API", "Kotlin"],
       "github": "https://github.com/alathereonn/Checkpoint1",
       "itchio": "#",

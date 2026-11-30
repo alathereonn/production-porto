@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./public/alathereonn-logo-transparent.png" alt="ALATHEREONN Logo" width="88" />
+  <img src="./public/alathereonn-logo-transparent.webp" alt="ALATHEREONN Logo" width="88" />
 </p>
 
 <h1 align="center">Alathereon Portfolio</h1>
@@ -62,7 +62,7 @@ web-porto/
 |   |-- certificates/
 |   |-- cv/
 |   |-- favicon.svg
-|   `-- alathereonn-logo-transparent.png
+|   `-- alathereonn-logo-transparent.webp
 |-- src/
 |   |-- assets/
 |   |   `-- style.css

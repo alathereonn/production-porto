@@ -1,4 +1,4 @@
-const imageModules = import.meta.glob('../images/*', {
+const imageModules = import.meta.glob('../images/*.webp', {
   eager: true,
   import: 'default',
   query: '?url',

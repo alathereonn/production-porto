@@ -11,7 +11,7 @@
       <button class="brand-button" type="button" aria-label="Go to Home" @click="scrollTo('home')">
         <img
           class="brand-logo"
-          src="/alathereonn-logo-transparent.png"
+          src="/alathereonn-logo-transparent.webp"
           alt=""
           aria-hidden="true"
         />

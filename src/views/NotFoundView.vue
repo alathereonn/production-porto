@@ -9,7 +9,7 @@
     <section class="not-found-content" aria-labelledby="not-found-title">
       <img
         class="not-found-logo"
-        src="/alathereonn-logo-transparent.png"
+        src="/alathereonn-logo-transparent.webp"
         alt=""
         aria-hidden="true"
       />

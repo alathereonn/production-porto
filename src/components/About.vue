@@ -164,7 +164,7 @@ const aboutSkillIcons = {
 
 const aboutEducationIcons = [
   {
-    src: '/informatika-itk.png',
+    src: '/informatika-itk.webp',
     color: '032580',
     href: 'https://if.itk.ac.id/',
   },
