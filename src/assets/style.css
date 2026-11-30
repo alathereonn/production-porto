@@ -1824,7 +1824,7 @@ section[id] {
 }
 
 .project-showcase__title {
-  color: #ffffff;
+  color: var(--color-primary);
   font-size: clamp(1.55rem, 2.45vw, 2.1rem);
   font-weight: 800;
   line-height: 1.15;

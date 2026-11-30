@@ -35,6 +35,15 @@
       "itchio": "#",
       "demo": "#"
     },
+        {
+      "title": "Checkpoint",
+      "description": "Keep track of your games, one session at a time.\nCheckpoint is an Android game backlog tracker that lets you discover games, organize your library, create daily quests, and track play sessions with a notification timer.",
+      "image": "src/images/Pasted image.png",
+      "tags": ["Flutter", "Dart", "SQLite", "RAWG API", "Kotlin"],
+      "github": "https://github.com/alathereonn/Checkpoint1",
+      "itchio": "#",
+      "demo": "#"
+    },
     {
       "title": "Layanan FRTI ITK",
       "description": "A web platform for FRTI ITK that centralizes faculty information, academic services, lecturer directories, accreditation data, news, agenda, and administrative service access.",
@@ -44,7 +53,7 @@
       "demo": "#" 
     },
     {
-      "title": "Digikids",
+      "title": "DigiKids",
       "description": "A digital education platform that helps parents and children build healthier gadget habits through research-based articles, screen time guidance, educational videos, alternative activities, and an admin-managed content system.",
       "image": "src/images/github15.webp",
       "tags": ["Vue.js", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express", "Supabase", "Cloudinary"],

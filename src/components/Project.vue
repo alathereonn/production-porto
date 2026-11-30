@@ -116,6 +116,9 @@
                 <svg v-else-if="tech === 'NLLB-200'" class="project-tech-badge__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
                 </svg>
+                <svg v-else-if="tech === 'RAWG API'" class="project-tech-badge__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="6" width="20" height="12" rx="4" /><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01" />
+                </svg>
                 {{ tech }}
               </span>
             </div>
@@ -607,6 +610,10 @@ const techConfigs = {
   "Laravel": { bg: "bg-[#FF2D20]", text: "text-white", icon: "laravel", iconColor: "white" },
   "Bootstrap": { bg: "bg-[#7952B3]", text: "text-white", icon: "bootstrap", iconColor: "white" },
   "Python": { bg: "bg-[#3776AB]", text: "text-white", icon: "python", iconColor: "white" },
+  "Flutter": { bg: "bg-[#02569B]", text: "text-white", icon: "flutter", iconColor: "white" },
+  "Dart": { bg: "bg-[#0175C2]", text: "text-white", icon: "dart", iconColor: "white" },
+  "SQLite": { bg: "bg-[#003B57]", text: "text-white", icon: "sqlite", iconColor: "white" },
+  "RAWG API": { bg: "bg-[#475569]", text: "text-white", icon: null },
   "Kotlin": { bg: "bg-[#7F52FF]", text: "text-white", icon: "kotlin", iconColor: "white" },
   "Jetpack Compose": { bg: "bg-[#4285F4]", text: "text-white", icon: "jetpackcompose", iconColor: "white" },
   "FastAPI": { bg: "bg-[#009688]", text: "text-white", icon: "fastapi", iconColor: "white" },
