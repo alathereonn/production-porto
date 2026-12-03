@@ -2,11 +2,11 @@
   "projects": [
     {
       "title": "Portfolio Website",
-      "description": "Personal portfolio of Zakaria Fattawari, as known as Alathereon that is built with modern web technologies. Features smooth scroll, dynamic typing effects, and custom CSS animations.",
-      "image": "src/images/github14.webp", 
-      "tags": ["Vue.js", "Vite", "Tailwind CSS", "JavaScript"], 
+      "description": "Personal portfolio website for Zakaria Fattawari, also known as Alathereon. Built with Vue.js and Vite, featuring animated sections, a project carousel, GitHub contribution activity, responsive layouts, and custom UI interactions.",
+      "image": "src/images/github14.webp",
+      "tags": ["Vue.js", "Vite", "JavaScript", "Swiper", "Tailwind CSS"],
       "github": "https://github.com/alathereonn/production-porto",
-      "demo": "https://alathereon.com" 
+      "demo": "https://alathereon.com"
     },
     {
       "title": "ECHOES: The Undying Follower",
@@ -41,8 +41,7 @@
       "image": "src/images/checkpoint.webp",
       "tags": ["Flutter", "Dart", "SQLite", "RAWG API", "Kotlin"],
       "github": "https://github.com/alathereonn/Checkpoint1",
-      "itchio": "#",
-      "demo": "#"
+      "demo": "https://play.google.com/store/apps/details?id=id.ac.itk.checkpoint&hl=id"
     },
     {
       "title": "Layanan FRTI ITK",
@@ -50,7 +49,7 @@
       "image": "src/images/github11.webp", 
       "tags": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Laravel", "PostgreSQL"],
       "github": "https://github.com/alathereonn/Layanan-Fakultas-Rekayasa-dan-Teknologi-Industri-ITK",
-      "demo": "#" 
+      "demo": "https://frti.itk.ac.id/" 
     },
     {
       "title": "DigiKids",
@@ -58,7 +57,15 @@
       "image": "src/images/github15.webp",
       "tags": ["Vue.js", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express", "Supabase", "Cloudinary"],
       "github": "https://github.com/Masdi2020/digikids",
-      "demo": "#"
+      "demo": "https://digikids.id/"
+    },
+        {
+      "title": "Connect 4 AI Game",
+      "description": "Implementation and Comparative Study of Alpha-Beta Pruning, Transposition Tables, and MTD(F) for Minimax Algorithm in a Two-Player Connect Four Game. A team project from ntroduction to Artificial Intelligence subject.",
+      "image": "src/images/github5.webp", 
+      "tags": ["React","TypeScript", "JavaScript"],
+      "github": "https://github.com/NotHydra/connect-4-game",
+      "demo": "https://connect-4-game-id.vercel.app/"
     },
     {
       "title": "PDF Compressor",
@@ -91,14 +98,6 @@
       "tags": ["JavaScript", "Vue.js", "Ollama", "Supabase", "PostgreSQL"],
       "github": "https://github.com/Naufalpc11/ai-personal-scheduler",
       "demo": "#" 
-    },
-    {
-      "title": "Connect 4 AI Game",
-      "description": "Implementation and Comparative Study of Alpha-Beta Pruning, Transposition Tables, and MTD(F) for Minimax Algorithm in a Two-Player Connect Four Game. A team project from ntroduction to Artificial Intelligence subject.",
-      "image": "src/images/github5.webp", 
-      "tags": ["React","TypeScript", "JavaScript"],
-      "github": "https://github.com/NotHydra/connect-4-game",
-      "demo": "https://connect-4-game-id.vercel.app/"
     },
     {
       "title": "ECHOES: The Undying Follower WIKI",

@@ -633,6 +633,7 @@ const techConfigs = {
   "Tokio": { bg: "bg-[#7C3AED]", text: "text-white", icon: null },
   "Rayon": { bg: "bg-[#9333EA]", text: "text-white", icon: null },
   "Vite": { bg: "bg-[#646CFF]", text: "text-white", icon: "vite", iconColor: "white" },
+  "Swiper": { bg: "bg-[#6332F6]", text: "text-white", icon: "swiper", iconColor: "white" },
   "Axios": { bg: "bg-[#5A29E4]", text: "text-white", icon: "axios", iconColor: "white" },
   "Godot": { bg: "bg-[#478CBF]", text: "text-white", icon: "godotengine", iconColor: "white" },
   "GDScript": { bg: "bg-[#478CBF]", text: "text-white", icon: "godotengine", iconColor: "white" },
